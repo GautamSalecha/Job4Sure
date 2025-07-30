@@ -97,7 +97,7 @@
                 </select>
             </div>
 
-            <div class="form-footer">
+             <div class="form-footer">
                 <input type="submit" value="SUBMIT" name="submit">
             </div>
         </form>
